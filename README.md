@@ -1,56 +1,18 @@
 <div align="center">
 
-# SALAMEH — Abdulrahman Salameh
+<!-- ⚡ NEON CYBER HEADER -->
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:020617,50:0f172a,100:0284c7&height=155&section=header&text=SALAMEH.DEV&fontSize=64&fontColor=e0f2fe&animation=scaleIn&desc=Full%20Stack%20Web%20%7C%20PHP%20Backend%20%7C%20SQL%20Architecture&descAlignY=76&descSize=18" width="100%" />
 
-### Full Stack Web Developer · Computer Science Graduate · Jordan 🇯🇴
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdelrahman-salameh-48632725b/)
-[![GitHub](https://img.shields.io/badge/GitHub-Abodsalameh123-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abodsalameh123)
+<!-- ⌨️ LIVE COMMAND STREAM -->
+<a href="https://github.com/Abodsalameh123">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=%24+whoami+%3D%3E+Abdulrahman+Salameh+(Amman%2C+JO);%24+cat+education.txt+%3D%3E+B.Sc.+CS+%40+Al+al-Bayt+(Very+Good);%24+git+log+-n+1+%3D%3E+10%2B+Web+Apps+%26+Dashboards+%40+Clever+Mind;%24+status+%3D%3E+Ready+for+Junior+Full+Stack+%2F+PHP+Roles" alt="Terminal Typing" />
+</a>
 
 </div>
 
 ---
 
-### 👨‍💻 About Me
+### 🖥️ System Boot & Workflow
 
-- 🎓 **B.Sc. in Computer Science** — Al al-Bayt University (Very Good GPA).
-- 🛠️ Building end-to-end web apps with **PHP, MySQL, JavaScript, HTML5, CSS3, Bootstrap 5, REST APIs, and JSON**.
-- 🌱 Expanding my stack into **React.js, Node.js, and Data Science** workflows.
-- 📍 Based in **Amman, Jordan** — open to Junior Full Stack, PHP, and Backend opportunities.
-
----
-
-### 🚀 Featured Work
-
-| Project | Stack | Highlights |
-| :--- | :--- | :--- |
-| **Local Service Booking Platform** *(Graduation Project)* | PHP, MySQL, JS, Bootstrap 5 RTL, Leaflet, PayPal | Booking flows, map integration, payment handling, and RTL UI. |
-| **Management Systems & Dashboards** | PHP, MySQL, JS, HTML/CSS | Restaurant, course, store, blog systems, and admin panels. |
-| **UI/UX Concepts & Storefronts** | HTML/CSS, RTL Layouts | E-commerce concepts and multi-screen web interfaces. |
-
----
-
-### 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,mysql,react,nodejs,git,github,vscode,postman" alt="Tech Stack Icons" />
-</p>
-
----
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abodsalameh123&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abodsalameh123&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Abodsalameh123&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-<p align="center">
-  <b>Always shipping, debugging, and iterating.</b>
-</p>
+```text
+[PRD / PDD Review] ──▶ [MySQL Schema & Auth] ──▶ [Native PHP + REST/JSON] ──▶ [Responsive UI & QA]
